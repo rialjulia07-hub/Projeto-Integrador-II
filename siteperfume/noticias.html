@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notícias | Martins Essence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aladin&family=Gilda+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="perfumariaarabe.css">
+  <link rel="stylesheet" href="noticias.css">
+</head>
+<body class="pg-noticias">
+
+  <div class="faixa-topo">
+    <strong>Perfumes Árabes Originais</strong> • Atendimento exclusivo pelo WhatsApp
+  </div>
+
+  <header class="topo">
+    <div class="topo-container">
+      <button type="button" id="abrir-menu" class="btn-menu" aria-label="Abrir menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="index.html" class="logo">Martins Essence</a>
+
+      <form class="busca">
+        <svg class="busca-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="campo-busca" placeholder="Buscar notícias..." aria-label="Buscar">
+      </form>
+
+      <nav class="menu-usuario" aria-label="Menu do usuário">
+        <a href="contato.html" class="nav-icone-link" title="Contato e Atendimento" aria-label="Contato e Atendimento">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span class="nav-label">Contato</span>
+        </a>
+
+        <a href="minha-conta.html" class="nav-icone-link" title="Minha Conta" aria-label="Minha Conta">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="nav-label">Minha Conta</span>
+        </a>
+
+        <a href="favoritos.html" class="nav-icone-link" title="Favoritos" aria-label="Favoritos">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="nav-label">Favoritos</span>
+        </a>
+
+        <a href="carrinho.html" class="nav-icone-link" title="Carrinho" aria-label="Carrinho">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="nav-label">Carrinho</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="fundo-menu" id="fundo-menu"></div>
+
+  <aside class="menu-lateral" id="menu-lateral" aria-hidden="true">
+    <button type="button" id="fechar-menu" class="btn-fechar" aria-label="Fechar menu">✕</button>
+    <h3>Categorias</h3>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="feminino.html">Perfumes Árabes Femininos</a>
+      <a href="masculino.html">Perfumes Árabes Masculinos</a>
+      <a href="unissex.html">Perfumes Árabes Unissex</a>
+      <a href="noticias.html" class="separador">Notícias</a>
+      <a href="quem-somos.html">Quem somos?</a>
+      <a href="contato.html">Contatos</a>
+    </nav>
+  </aside>
+
+  <div class="faixa">Fique por dentro das novidades da Martins Essence</div>
+
+  <main>
+    <section class="feed">
+      <h2>Notícias</h2>
+
+      <div class="feed-lista" id="feed"></div>
+
+      <p class="vazio" id="vazio" hidden>
+        Nenhuma notícia encontrada.<br>
+        <a href="index.html">Voltar para a página inicial</a>
+      </p>
+
+      <button type="button" id="btn-mais" class="pp-btn pp-btn-secundario feed-mais" hidden>Ver mais notícias</button>
+      <div id="sentinela" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <a href="contato.html">Contato +55 17 99159-6611</a>
+    <a href="noticias.html">Novidades &amp; Dicas</a>
+  </footer>
+
+  <script src="menu.js"></script>
+  <script>
+    const NOTICIAS = [
+      {
+        titulo: "Black Friday na Martins Essence",
+        categoria: "Promoções",
+        data: "2026-11-27",
+        tipo: "foto",
+        midia: "img/khamrah.png",
+        texto: "Os perfumes árabes mais desejados estão em destaque nesta Black Friday. Fale com a gente pelo WhatsApp e confira as condições especiais."
+      },
+      {
+        titulo: "Chegou o Lattafa Fakhar Gold",
+        categoria: "Lançamentos",
+        data: "2026-11-20",
+        tipo: "foto",
+        midia: "img/fakhar-gold.webp",
+        texto: "Um perfume marcante, com a assinatura do ouro árabe. Já disponível na categoria masculina, em frasco de 100ml."
+      },
+      {
+        titulo: "Como aplicar perfume árabe do jeito certo",
+        categoria: "Dicas",
+        data: "2026-11-15",
+        tipo: "video",
+        midia: "video/como-aplicar.mp4",
+        poster: "img/sabah-al-ward.jpg",
+        texto: "Pulso, pescoço e roupas: veja onde aplicar para a fragrância durar mais e se espalhar melhor ao longo do dia."
+      },
+      {
+        titulo: "Entre no nosso Grupo VIP",
+        categoria: "Comunidade",
+        data: "2026-11-08",
+        tipo: "foto",
+        midia: "img/sabah-al-ward.jpg",
+        texto: "Novidades, ofertas antecipadas e lançamentos em primeira mão direto no WhatsApp. É só entrar pela página de contato."
+      },
+      {
+        titulo: "Novidade: Fakhar Rosa 25ml",
+        categoria: "Lançamentos",
+        data: "2026-10-30",
+        tipo: "foto",
+        midia: "img/fakhar-rosa.webp",
+        texto: "O tamanho perfeito para levar na bolsa ou experimentar uma nova fragrância sem compromisso."
+      },
+      {
+        titulo: "Como conservar o seu perfume",
+        categoria: "Dicas",
+        data: "2026-10-22",
+        tipo: "foto",
+        midia: "img/oud-sublime.png",
+        texto: "Evite sol, calor e umidade. Guardar o frasco em local fresco e protegido mantém o aroma intacto por muito mais tempo."
+      }
+    ];
+
+    const POR_PAGINA = 3;
+    let visiveis = POR_PAGINA;
+
+    const feed = document.getElementById("feed");
+    const vazio = document.getElementById("vazio");
+    const btnMais = document.getElementById("btn-mais");
+    const campo = document.getElementById("campo-busca");
+
+    function criar(tag, classe, texto) {
+      const el = document.createElement(tag);
+      if (classe) el.className = classe;
+      if (texto !== undefined) el.textContent = texto;
+      return el;
+    }
+
+    function formatarData(iso) {
+      return new Date(iso + "T12:00:00").toLocaleDateString("pt-BR", {
+        day: "2-digit", month: "long", year: "numeric"
+      });
+    }
+
+    function criarMidia(n) {
+      const caixa = criar("div", "noticia-midia");
+
+      if (n.tipo === "video") {
+        const video = document.createElement("video");
+        video.controls = true;
+        video.preload = "metadata";
+        if (n.poster) video.poster = n.poster;
+        video.src = n.midia;
+        video.addEventListener("error", function () {
+          caixa.innerHTML = "";
+          caixa.appendChild(criar("p", "noticia-sem-video", "Vídeo indisponível no momento."));
+        }, true);
+        caixa.appendChild(video);
+      } else {
+        const img = document.createElement("img");
+        img.src = n.midia;
+        img.alt = n.titulo;
+        img.loading = "lazy";
+        caixa.appendChild(img);
+      }
+      return caixa;
+    }
+
+    function criarCard(n) {
+      const card = criar("article", "noticia");
+      card.appendChild(criarMidia(n));
+
+      const corpo = criar("div", "noticia-corpo");
+      const meta = criar("p", "noticia-meta");
+      meta.appendChild(criar("span", "noticia-tag", n.categoria));
+      meta.appendChild(criar("time", "", formatarData(n.data)));
+
+      corpo.appendChild(meta);
+      corpo.appendChild(criar("h3", "", n.titulo));
+      corpo.appendChild(criar("p", "noticia-texto", n.texto));
+      card.appendChild(corpo);
+      return card;
+    }
+
+    function filtradas() {
+      const termo = campo.value.toLowerCase().trim();
+      return NOTICIAS
+        .filter(function (n) {
+          return (n.titulo + " " + n.texto + " " + n.categoria).toLowerCase().includes(termo);
+        })
+        .sort(function (a, b) { return b.data.localeCompare(a.data); });
+    }
+
+    function render() {
+      const lista = filtradas();
+      feed.innerHTML = "";
+      lista.slice(0, visiveis).forEach(function (n) { feed.appendChild(criarCard(n)); });
+      vazio.hidden = lista.length > 0;
+      btnMais.hidden = visiveis >= lista.length;
+    }
+
+    function carregarMais() {
+      if (visiveis >= filtradas().length) return;
+      visiveis += POR_PAGINA;
+      render();
+    }
+
+    campo.addEventListener("input", function () {
+      visiveis = POR_PAGINA;
+      render();
+    });
+    btnMais.addEventListener("click", carregarMais);
+
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entradas) {
+        if (entradas[0].isIntersecting) carregarMais();
+      }, { rootMargin: "200px" }).observe(document.getElementById("sentinela"));
+    }
+
+    render();
+  </script>
+  <script src="auth.js"></script>
+</body>
+</html>

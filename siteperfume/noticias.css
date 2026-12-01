@@ -1,0 +1,137 @@
+/* ===== PÁGINA DE NOTÍCIAS (carregar depois do perfumariaarabe.css) ===== */
+.feed {
+  width: 720px;
+  max-width: 92%;
+  margin: 0 auto;
+  padding: 48px 0 20px;
+}
+
+.feed h2 {
+  text-align: center;
+  font-weight: normal;
+  font-size: 26px;
+  text-transform: uppercase;
+  color: #4a1c14;
+  margin-bottom: 32px;
+}
+
+.feed-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.noticia {
+  background: #ffffff;
+  border: 1px solid #e6dcd8;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(74, 28, 20, 0.08);
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+  animation: surgirSuave 0.45s ease backwards;
+}
+
+.noticia:hover {
+  border-color: #4a1c14;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(74, 28, 20, 0.14);
+}
+
+.noticia-midia {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #f3eeec;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.noticia-midia img,
+.noticia-midia video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.noticia:hover .noticia-midia img {
+  transform: scale(1.03);
+}
+
+.noticia-sem-video {
+  font-size: 14px;
+  color: #6b5550;
+}
+
+.noticia-corpo {
+  padding: 20px 24px 24px;
+}
+
+.noticia-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+  color: #6b5550;
+  margin-bottom: 10px;
+}
+
+.noticia-tag {
+  background: #f1c9b4;
+  color: #4a1c14;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 14px;
+}
+
+.noticia h3 {
+  font-weight: normal;
+  font-size: 22px;
+  line-height: 1.25;
+  color: #4a1c14;
+  margin-bottom: 10px;
+}
+
+.noticia-texto {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333333;
+}
+
+.feed-mais {
+  width: auto;
+  margin: 28px auto 0;
+  padding: 13px 28px;
+}
+
+.pg-noticias .vazio {
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+@media (max-width: 500px) {
+  .feed {
+    padding-top: 32px;
+  }
+
+  .feed h2 {
+    font-size: 22px;
+    margin-bottom: 24px;
+  }
+
+  .noticia-corpo {
+    padding: 16px 16px 20px;
+  }
+
+  .noticia h3 {
+    font-size: 19px;
+  }
+
+  .noticia-texto {
+    font-size: 15px;
+  }
+}

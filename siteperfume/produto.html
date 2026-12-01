@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produto | Martins Essence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aladin&family=Gilda+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="perfumariaarabe.css">
+</head>
+<body>
+
+  <div class="faixa-topo">
+    <strong>Perfumes Árabes Originais</strong> • Atendimento exclusivo pelo WhatsApp
+  </div>
+
+  <header class="topo">
+    <div class="topo-container">
+      <button type="button" id="abrir-menu" class="btn-menu" aria-label="Abrir menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="index.html" class="logo">Martins Essence</a>
+
+      <form class="busca">
+        <svg class="busca-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" placeholder="Buscar" aria-label="Buscar">
+      </form>
+
+      <nav class="menu-usuario" aria-label="Menu do usuário">
+        <a href="contato.html" class="nav-icone-link" title="Contato e Atendimento" aria-label="Contato e Atendimento">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span class="nav-label">Contato</span>
+        </a>
+
+        <a href="minha-conta.html" class="nav-icone-link" title="Minha Conta" aria-label="Minha Conta">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <span class="nav-label">Minha Conta</span>
+        </a>
+
+        <a href="favoritos.html" class="nav-icone-link" title="Favoritos" aria-label="Favoritos">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="nav-label">Favoritos</span>
+        </a>
+
+        <a href="carrinho.html" class="nav-icone-link" title="Carrinho" aria-label="Carrinho">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="nav-label">Carrinho</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="fundo-menu" id="fundo-menu"></div>
+
+  <aside class="menu-lateral" id="menu-lateral" aria-hidden="true">
+    <button type="button" id="fechar-menu" class="btn-fechar" aria-label="Fechar menu">✕</button>
+    <h3>Categorias</h3>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="feminino.html">Perfumes Árabes Femininos</a>
+      <a href="masculino.html">Perfumes Árabes Masculinos</a>
+      <a href="unissex.html">Perfumes Árabes Unissex</a>
+      <a href="noticias.html" class="separador">Notícias</a>
+      <a href="quem-somos.html">Quem somos?</a>
+      <a href="contato.html">Contatos</a>
+    </nav>
+  </aside>
+
+  <main class="pp">
+
+    <div class="pp-barra">
+      <nav class="pp-trilha" id="trilha"></nav>
+      <a href="javascript:history.back()" class="pp-voltar">← Voltar</a>
+    </div>
+
+    <div class="pp-cartao" id="conteudo">
+
+      <!-- GALERIA -->
+      <div class="pp-galeria">
+        <div class="pp-miniaturas" id="miniaturas"></div>
+        <div class="pp-foto">
+          <img id="foto-principal" src="" alt="">
+        </div>
+      </div>
+
+      <!-- INFORMAÇÕES -->
+      <div class="pp-info">
+        <div class="pp-topo">
+          <p class="pp-marca" id="marca"></p>
+          <button type="button" id="coracao" class="pp-coracao" aria-label="Favoritar">♡</button>
+        </div>
+
+        <h1 id="nome"></h1>
+
+        <p class="pp-preco" id="preco"></p>
+        <p class="pp-parcelas" id="parcelas"></p>
+
+        <h2>O que você precisa saber sobre este produto</h2>
+        <ul class="pp-detalhes" id="detalhes"></ul>
+
+        <h2>Descrição</h2>
+        <p class="pp-descricao" id="descricao"></p>
+      </div>
+
+      <!-- CAIXA DE COMPRA -->
+      <aside class="pp-compra">
+        <p class="pp-estoque">Estoque disponível</p>
+
+        <div class="pp-qtd-linha">
+          <span>Quantidade:</span>
+          <div class="pp-qtd">
+            <button type="button" id="qtd-menos" aria-label="Diminuir">−</button>
+            <span id="qtd-valor">1</span>
+            <button type="button" id="qtd-mais" aria-label="Aumentar">+</button>
+          </div>
+        </div>
+
+        <a href="#" id="btn-comprar" class="pp-btn pp-btn-principal" target="_blank" rel="noopener">Comprar agora</a>
+        <button type="button" id="btn-carrinho" class="pp-btn pp-btn-secundario">Adicionar ao carrinho</button>
+        <button type="button" id="btn-favoritar" class="pp-btn pp-btn-favorito">♡ Favoritar</button>
+
+        <div class="pp-loja">
+          <p class="pp-loja-nome">Vendido por Martins Essence</p>
+          <p class="pp-loja-sub">Atendimento direto pelo WhatsApp</p>
+        </div>
+      </aside>
+
+    </div>
+
+    <p class="pp-erro" id="erro" hidden>
+      Produto não encontrado. <a href="index.html">Voltar para a página inicial</a>
+    </p>
+
+  </main>
+
+  <footer class="rodape">
+    <a href="contato.html">Contato +55 17 99159-6611</a>
+    <a href="noticias.html">Novidades &amp; Dicas</a>
+  </footer>
+
+  <script src="produtos.js"></script>
+  <script src="menu.js"></script>
+  <script>
+    const WHATSAPP = "5517991596611";
+    const PARCELAS = 3;
+
+    const id = new URLSearchParams(window.location.search).get("id");
+    const produto = (window.PRODUTOS && Object.prototype.hasOwnProperty.call(window.PRODUTOS, id))
+      ? window.PRODUTOS[id]
+      : null;
+
+    if (!produto) {
+      document.getElementById("conteudo").hidden = true;
+      document.getElementById("erro").hidden = false;
+    } else {
+      document.title = produto.nome + " | Martins Essence";
+
+      const trilha = document.getElementById("trilha");
+      trilha.innerHTML =
+        '<a href="index.html">Início</a> <span>›</span> ' +
+        '<a href="' + produto.pagina + '">Perfumes ' + produto.categoria + '</a> <span>›</span> ' +
+        '<span class="pp-atual"></span>';
+      trilha.querySelector(".pp-atual").textContent = produto.nome;
+
+      document.getElementById("marca").textContent = "Marca: " + produto.marca;
+      document.getElementById("nome").textContent = produto.nome;
+      document.getElementById("preco").textContent = formatarPreco(produto.preco);
+      document.getElementById("descricao").textContent = produto.descricao;
+
+      if (PARCELAS > 1) {
+        document.getElementById("parcelas").textContent =
+          "ou " + PARCELAS + "x de " + formatarPreco(produto.preco / PARCELAS) + " sem juros";
+      }
+
+      const itens = [
+        "Marca: " + produto.marca,
+        "Volume da unidade: " + produto.volume,
+        "Categoria: Perfumes Árabes " + produto.categoria
+      ];
+      if (produto.concentracao) itens.splice(2, 0, "Concentração: " + produto.concentracao);
+
+      const lista = document.getElementById("detalhes");
+      itens.forEach(function (texto) {
+        const li = document.createElement("li");
+        li.textContent = texto;
+        lista.appendChild(li);
+      });
+
+      const fotoPrincipal = document.getElementById("foto-principal");
+      const miniaturas = document.getElementById("miniaturas");
+      fotoPrincipal.src = produto.imagens[0];
+      fotoPrincipal.alt = produto.nome;
+
+      produto.imagens.forEach(function (src, i) {
+        const botao = document.createElement("button");
+        botao.type = "button";
+        botao.className = "pp-mini" + (i === 0 ? " ativa" : "");
+        const img = document.createElement("img");
+        img.src = src;
+        img.alt = produto.nome + " - foto " + (i + 1);
+        botao.appendChild(img);
+        botao.addEventListener("click", function () {
+          fotoPrincipal.src = src;
+          miniaturas.querySelectorAll(".pp-mini").forEach(function (m) { m.classList.remove("ativa"); });
+          botao.classList.add("ativa");
+        });
+        miniaturas.appendChild(botao);
+      });
+
+      let quantidade = 1;
+      const qtdValor = document.getElementById("qtd-valor");
+
+      function atualizarCompra() {
+        qtdValor.textContent = quantidade;
+        const mensagem = "Olá! Tenho interesse no produto: " + produto.nome +
+          "\nQuantidade: " + quantidade +
+          "\nTotal: " + formatarPreco(produto.preco * quantidade);
+        document.getElementById("btn-comprar").href =
+          "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(mensagem);
+      }
+
+      document.getElementById("qtd-menos").addEventListener("click", function () {
+        quantidade = Math.max(1, quantidade - 1);
+        atualizarCompra();
+      });
+      document.getElementById("qtd-mais").addEventListener("click", function () {
+        quantidade = Math.min(99, quantidade + 1);
+        atualizarCompra();
+      });
+      atualizarCompra();
+
+      const btnCarrinho = document.getElementById("btn-carrinho");
+      btnCarrinho.addEventListener("click", function () {
+        const carrinho = JSON.parse(localStorage.getItem("carrinho")) || [];
+        const existente = carrinho.find(function (c) { return c.id === id; });
+
+        if (existente) {
+          existente.qtd = Math.min(99, existente.qtd + quantidade);
+        } else {
+          carrinho.push({
+            id: id,
+            nome: produto.nome,
+            preco: produto.preco,
+            imagem: produto.imagens[0],
+            qtd: quantidade
+          });
+        }
+
+        localStorage.setItem("carrinho", JSON.stringify(carrinho));
+        if (window.atualizarContadoresTopo) window.atualizarContadoresTopo();
+        if (window.mostrarToast) window.mostrarToast("✓ Adicionado ao carrinho!");
+
+        btnCarrinho.textContent = "✓ Adicionado";
+        setTimeout(function () { btnCarrinho.textContent = "Adicionar ao carrinho"; }, 1500);
+      });
+
+      const btnFav = document.getElementById("btn-favoritar");
+      const coracao = document.getElementById("coracao");
+
+      function getFavoritos() {
+        return JSON.parse(localStorage.getItem("favoritos")) || [];
+      }
+
+      function atualizarFavorito() {
+        const favoritado = getFavoritos().some(function (p) { return p.id === id; });
+        btnFav.classList.toggle("ativo", favoritado);
+        btnFav.textContent = favoritado ? "♥ Favoritado" : "♡ Favoritar";
+        coracao.classList.toggle("ativo", favoritado);
+        coracao.textContent = favoritado ? "♥" : "♡";
+        if (window.atualizarContadoresTopo) window.atualizarContadoresTopo();
+      }
+
+      function alternarFavorito() {
+        let favoritos = getFavoritos();
+        if (favoritos.some(function (p) { return p.id === id; })) {
+          favoritos = favoritos.filter(function (p) { return p.id !== id; });
+          if (window.mostrarToast) window.mostrarToast("Removido dos favoritos");
+        } else {
+          favoritos.push({
+            id: id,
+            nome: produto.nome,
+            preco: formatarPreco(produto.preco),
+            imagem: produto.imagens[0]
+          });
+          if (window.mostrarToast) window.mostrarToast("♥ Adicionado aos favoritos!");
+        }
+        localStorage.setItem("favoritos", JSON.stringify(favoritos));
+        atualizarFavorito();
+      }
+
+      btnFav.addEventListener("click", alternarFavorito);
+      coracao.addEventListener("click", alternarFavorito);
+      atualizarFavorito();
+    }
+  </script>
+  <script src="auth.js"></script>
+</body>
+</html>
